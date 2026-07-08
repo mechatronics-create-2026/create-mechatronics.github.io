@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CREATE Mechatronics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+    <div class="orb orb-three"></div>
+  </div>
+
+  <header class="navbar">
+    <a class="logo" href="#">
+      <span class="logo-mark">C</span>
+      <span>CREATE Mechatronics</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#lectures">Lectures</a>
+      <a href="#project">Project</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Grade 11–12 Engineering Workshop</p>
+      <h1>Hello, welcome to <span>CREATE Mechatronics</span>.</h1>
+      <p class="hero-text">
+        Learn Arduino, sensors, motors, LCD displays, and mechanical design by building
+        a robot that can sense, decide, and move through a labyrinth.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="button primary" href="#lectures">Start Learning</a>
+        <a class="button secondary" href="#project">View Final Project</a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article>
+        <strong>01</strong>
+        <span>Arduino Coding</span>
+      </article>
+      <article>
+        <strong>02</strong>
+        <span>Sensors + LCD</span>
+      </article>
+      <article>
+        <strong>03</strong>
+        <span>Motors + Mechanisms</span>
+      </article>
+      <article>
+        <strong>04</strong>
+        <span>Robot Challenge</span>
+      </article>
+    </section>
+
+    <section id="lectures" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Student Slides</p>
+        <h2>Lecture Links</h2>
+        <p>Click a card to open the lecture PDF in a new tab.</p>
+      </div>
+
+      <div class="card-grid">
+        <a class="lecture-card" href="lectures/lecture1.pdf" target="_blank">
+          <span class="card-number">01</span>
+          <h3>Lecture 1</h3>
+          <p>Introduction to Mechatronics</p>
+        </a>
+
+        <a class="lecture-card" href="lectures/lecture2.pdf" target="_blank">
+          <span class="card-number">02</span>
+          <h3>Lecture 2</h3>
+          <p>Arduino Programming Basics</p>
+        </a>
+
+        <a class="lecture-card" href="lectures/lecture3.pdf" target="_blank">
+          <span class="card-number">03</span>
+          <h3>Lecture 3</h3>
+          <p>Motors and Mechanical Attachments</p>
+        </a>
+
+        <a class="lecture-card" href="lectures/lecture4.pdf" target="_blank">
+          <span class="card-number">04</span>
+          <h3>Lecture 4</h3>
+          <p>Sensors and Obstacle Detection</p>
+        </a>
+
+        <a class="lecture-card" href="lectures/lecture5.pdf" target="_blank">
+          <span class="card-number">05</span>
+          <h3>Lecture 5</h3>
+          <p>LCD Display and Robot Status</p>
+        </a>
+
+        <a class="lecture-card special" href="lectures/final-project.pdf" target="_blank">
+          <span class="card-number">★</span>
+          <h3>Final Project</h3>
+          <p>Labyrinth Cleaning Unit Brief</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="project" class="project-panel">
+      <div>
+        <p class="eyebrow">Final Challenge</p>
+        <h2>Labyrinth Cleaning Unit</h2>
+        <p>
+          Teams will build an autonomous robot that moves through a labyrinth, avoids walls
+          using an ultrasonic sensor, scans with a servo, and chooses the clearest path.
+        </p>
+      </div>
+
+      <ul class="project-list">
+        <li>Ultrasonic sensor detects distance</li>
+        <li>Servo scans left and right</li>
+        <li>L298N controls two DC motors</li>
+        <li>LCD shows robot status</li>
+      </ul>
+    </section>
+
+    <section id="resources" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Extra Materials</p>
+        <h2>Resources</h2>
+      </div>
+
+      <div class="resource-row">
+        <a href="handouts/arduino-functions.pdf" target="_blank">Arduino Functions Handout</a>
+        <a href="handouts/l298n-wiring.pdf" target="_blank">L298N Wiring Guide</a>
+        <a href="code/final-robot.ino" target="_blank">Final Robot Code</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CREATE Mechatronics • Student Resource Site</p>
+  </footer>
+</body>
+</html>
