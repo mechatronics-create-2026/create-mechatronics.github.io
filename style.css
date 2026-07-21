@@ -32,8 +32,8 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 42px 42px;
   mask-image: linear-gradient(to bottom, black, transparent 85%);
 }
@@ -73,7 +73,9 @@ body {
 }
 
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0) scale(1);
   }
 
@@ -92,11 +94,11 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 14px;
-  border: 1px solid rgba(255,255,255,0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 22px;
-  background: rgba(255,255,255,0.08);
+  background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(14px);
-  box-shadow: 0 20px 60px rgba(0,0,0,0.22);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
 }
 
 .logo {
@@ -125,7 +127,7 @@ body {
 }
 
 .nav-links a {
-  color: rgba(255,255,255,0.78);
+  color: rgba(255, 255, 255, 0.78);
   text-decoration: none;
   font-weight: 600;
 }
@@ -179,7 +181,7 @@ h1 span {
   max-width: 720px;
   margin: 28px 0 0;
   font-size: 1.22rem;
-  color: rgba(237,247,255,0.78);
+  color: rgba(237, 247, 255, 0.78);
 }
 
 .hero-buttons {
@@ -210,8 +212,8 @@ h1 span {
 
 .secondary {
   color: white;
-  border: 1px solid rgba(255,255,255,0.25);
-  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 /* Stats */
@@ -225,9 +227,9 @@ h1 span {
 
 .stats article {
   padding: 18px;
-  border: 1px solid rgba(255,255,255,0.12);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 18px;
-  background: rgba(255,255,255,0.07);
+  background: rgba(255, 255, 255, 0.07);
 }
 
 .stats strong {
@@ -237,7 +239,7 @@ h1 span {
 }
 
 .stats span {
-  color: rgba(237,247,255,0.78);
+  color: rgba(237, 247, 255, 0.78);
 }
 
 /* General sections */
@@ -257,7 +259,7 @@ h2 {
 }
 
 .section-heading p:last-child {
-  color: rgba(237,247,255,0.72);
+  color: rgba(237, 247, 255, 0.72);
 }
 
 /* Schedule / Course Timeline */
@@ -268,12 +270,12 @@ h2 {
   margin: 70px 0;
   padding: 46px 28px 56px;
   border-radius: 32px;
-  border: 1px solid rgba(255,255,255,0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   background:
-    linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05)),
-    rgba(55,55,55,0.72);
+    linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05)),
+    rgba(55, 55, 55, 0.72);
   backdrop-filter: blur(16px);
-  box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
 }
 
 .schedule-heading {
@@ -288,8 +290,8 @@ h2 {
   letter-spacing: -0.04em;
   color: white;
   text-shadow:
-    4px 4px 0 rgba(0,0,0,0.35),
-    0 0 24px rgba(200,165,255,0.55);
+    4px 4px 0 rgba(0, 0, 0, 0.35),
+    0 0 24px rgba(200, 165, 255, 0.55);
 }
 
 .schedule-grid {
@@ -311,7 +313,7 @@ h2 {
   font-size: 3.4rem;
   line-height: 1;
   margin-bottom: -4px;
-  filter: drop-shadow(0 10px 14px rgba(0,0,0,0.35));
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
   animation: robotBounce 3s ease-in-out infinite;
 }
 
@@ -344,8 +346,8 @@ h2 {
   font-weight: 900;
   letter-spacing: -0.04em;
   box-shadow:
-    0 8px 20px rgba(0,0,0,0.24),
-    inset 0 -4px 0 rgba(0,0,0,0.08);
+    0 8px 20px rgba(0, 0, 0, 0.24),
+    inset 0 -4px 0 rgba(0, 0, 0, 0.08);
 }
 
 .day-card ul {
@@ -374,11 +376,11 @@ h2 {
 
 .ring {
   position: absolute;
-  border: 7px solid rgba(255,255,255,0.95);
+  border: 7px solid rgba(255, 255, 255, 0.95);
   border-radius: 999px;
   box-shadow:
-    0 0 22px rgba(214,183,255,0.9),
-    0 0 48px rgba(214,183,255,0.5);
+    0 0 22px rgba(214, 183, 255, 0.9),
+    0 0 48px rgba(214, 183, 255, 0.5);
   opacity: 0.8;
 }
 
@@ -404,7 +406,9 @@ h2 {
 }
 
 @keyframes robotBounce {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -427,8 +431,8 @@ h2 {
   overflow: hidden;
   padding: 24px;
   border-radius: 24px;
-  border: 1px solid rgba(255,255,255,0.13);
-  background: rgba(255,255,255,0.085);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.085);
   color: white;
   text-decoration: none;
   backdrop-filter: blur(12px);
@@ -441,15 +445,15 @@ h2 {
   inset: auto -30px -70px auto;
   width: 150px;
   height: 150px;
-  background: rgba(0,214,255,0.22);
+  background: rgba(0, 214, 255, 0.22);
   border-radius: 999px;
   transition: transform 0.22s ease;
 }
 
 .lecture-card:hover {
   transform: translateY(-8px);
-  background: rgba(255,255,255,0.13);
-  border-color: rgba(124,231,255,0.55);
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(124, 231, 255, 0.55);
 }
 
 .lecture-card:hover::after {
@@ -468,11 +472,11 @@ h2 {
 
 .lecture-card p {
   margin: 0;
-  color: rgba(237,247,255,0.72);
+  color: rgba(237, 247, 255, 0.72);
 }
 
 .special {
-  background: linear-gradient(135deg, rgba(0,214,255,0.22), rgba(41,255,168,0.16));
+  background: linear-gradient(135deg, rgba(0, 214, 255, 0.22), rgba(41, 255, 168, 0.16));
 }
 
 /* Project panel */
@@ -485,15 +489,15 @@ h2 {
   margin: 70px 0;
   padding: 34px;
   border-radius: 28px;
-  border: 1px solid rgba(255,255,255,0.16);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   background:
-    linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06)),
-    rgba(255,255,255,0.08);
+    linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06)),
+    rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(16px);
 }
 
 .project-panel p {
-  color: rgba(237,247,255,0.76);
+  color: rgba(237, 247, 255, 0.76);
 }
 
 .project-list {
@@ -505,8 +509,8 @@ h2 {
 .project-list li {
   padding: 13px 0 13px 32px;
   position: relative;
-  color: rgba(237,247,255,0.84);
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: rgba(237, 247, 255, 0.84);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .project-list li::before {
@@ -530,12 +534,12 @@ h2 {
   text-decoration: none;
   padding: 12px 16px;
   border-radius: 999px;
-  background: rgba(255,255,255,0.09);
-  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .resource-row a:hover {
-  background: rgba(255,255,255,0.15);
+  background: rgba(255, 255, 255, 0.15);
 }
 
 /* Footer */
@@ -544,7 +548,7 @@ footer {
   width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
   padding: 40px 0 50px;
-  color: rgba(237,247,255,0.58);
+  color: rgba(237, 247, 255, 0.58);
   text-align: center;
 }
 
@@ -602,6 +606,7 @@ footer {
 }
 
 @media (max-width: 520px) {
+
   main,
   .navbar,
   footer {
