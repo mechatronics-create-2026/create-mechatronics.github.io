@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CREATE Mechatronics</title>
-  <link rel="stylesheet" href="./style.css?v=3" />
+  <link rel="stylesheet" href="./style.css?v=7" />
 </head>
 
 <body>
@@ -23,7 +22,8 @@
 
     <nav class="nav-links">
       <a href="#schedule">Schedule</a>
-      <a href="#lectures">Lectures</a>
+      <a href="#lectures">Arduino</a>
+      <a href="#mechanical">Mechanical</a>
       <a href="#project">Project</a>
       <a href="#resources">Resources</a>
     </nav>
@@ -36,8 +36,8 @@
       <h1>Hello, welcome to <span>CREATE Mechatronics</span>.</h1>
 
       <p class="hero-text">
-        Learn Arduino, sensors, motors, LCD displays, and mechanical design by building
-        a robot that can sense, decide, and move through a labyrinth.
+        Learn Arduino, sensors, motors, LCD displays, mechanical design, and CAD by
+        building hands-on engineering projects and preparing for the final robot challenge.
       </p>
 
       <div class="hero-buttons">
@@ -46,26 +46,18 @@
       </div>
     </section>
 
-    <section class="stats">
-      <article>
+    <section class="track-buttons">
+      <a class="track-card" href="#lectures">
         <strong>01</strong>
-        <span>Arduino Coding</span>
-      </article>
+        <h3>Arduino + Electronics</h3>
+        <p>Arduino coding, sensors, LCD displays, motors, and robot control.</p>
+      </a>
 
-      <article>
+      <a class="track-card" href="#mechanical">
         <strong>02</strong>
-        <span>Sensors + LCD</span>
-      </article>
-
-      <article>
-        <strong>03</strong>
-        <span>Motors + Mechanisms</span>
-      </article>
-
-      <article>
-        <strong>04</strong>
-        <span>Robot Challenge</span>
-      </article>
+        <h3>Mechanical + CAD Design</h3>
+        <p>Mechanical design principles, CAD lectures, modelling, and design activities.</p>
+      </a>
     </section>
 
     <section id="schedule" class="schedule-section">
@@ -138,16 +130,16 @@
 
     <section id="lectures" class="section-block">
       <div class="section-heading">
-        <p class="eyebrow">Student Slides</p>
-        <h2>Lecture Links</h2>
-        <p>Click a card to open the lecture PDF in a new tab.</p>
+        <p class="eyebrow">Arduino + Electronics</p>
+        <h2>Arduino Lecture Links</h2>
+        <p>Click a card to open the Arduino or electronics PDF in a new tab.</p>
       </div>
 
       <div class="card-grid">
         <a class="lecture-card" href="lectures/lecture1.pdf" target="_blank">
           <span class="card-number">01</span>
           <h3>Lecture 1</h3>
-          <p>Introduction to Mechatronics</p>
+          <p>Circuits 101</p>
         </a>
 
         <a class="lecture-card" href="lectures/lecture2.pdf" target="_blank">
@@ -159,7 +151,7 @@
         <a class="lecture-card" href="lectures/lecture3.pdf" target="_blank">
           <span class="card-number">03</span>
           <h3>Lecture 3</h3>
-          <p>Motors and Mechanical Attachments</p>
+          <p>Motors and Motor Programming</p>
         </a>
 
         <a class="lecture-card" href="lectures/lecture4.pdf" target="_blank">
@@ -178,6 +170,46 @@
           <span class="card-number">★</span>
           <h3>Final Project</h3>
           <p>Labyrinth Cleaning Unit Brief</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="mechanical" class="section-block mechanical-section">
+      <div class="section-heading">
+        <p class="eyebrow">Mechanical Design + CAD</p>
+        <h2>Mechanical Lecture Links</h2>
+        <p>Click a card to open the mechanical design or CAD PDF in a new tab.</p>
+      </div>
+
+      <div class="card-grid">
+        <a class="lecture-card mechanical-card" href="mechanical/mechanical-design-principles.pdf" target="_blank">
+          <span class="card-number">M1</span>
+          <h3>Lecture 1</h3>
+          <p>Mechanical Design Principles</p>
+        </a>
+
+        <a class="lecture-card mechanical-card" href="mechanical/cad-lecture.pdf" target="_blank">
+          <span class="card-number">M2</span>
+          <h3>CAD Lecture</h3>
+          <p>Introduction to CAD and 3D Modelling</p>
+        </a>
+
+        <a class="lecture-card mechanical-card" href="mechanical/cad-activity-1.pdf" target="_blank">
+          <span class="card-number">A1</span>
+          <h3>CAD Activity 1</h3>
+          <p>Basic Sketching and Extrusion</p>
+        </a>
+
+        <a class="lecture-card mechanical-card" href="mechanical/cad-activity-2.pdf" target="_blank">
+          <span class="card-number">A2</span>
+          <h3>CAD Activity 2</h3>
+          <p>Assemblies, Parts, and Constraints</p>
+        </a>
+
+        <a class="lecture-card mechanical-card" href="mechanical/cad-activity-3.pdf" target="_blank">
+          <span class="card-number">A3</span>
+          <h3>CAD Activity 3</h3>
+          <p>Final CAD Design Challenge</p>
         </a>
       </div>
     </section>
@@ -230,5 +262,4 @@
     <p>CREATE Mechatronics • Student Resource Site</p>
   </footer>
 </body>
-
 </html>
